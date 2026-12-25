@@ -1,0 +1,810 @@
+{
+ "source": "Tanzil.net - quran-uthmani (waqf + sajdah marks)",
+ "source_url": "https://tanzil.net/download/",
+ "script": "Uthmani (Tanzil / madinah mushaf)",
+ "surahs": 114,
+ "ayahs": 6236,
+ "total_bytes": 1489147,
+ "basmala_note": "البسملة آية 1 في الفاتحة فقط. في السور 2-114 شيلنا البسملة من أول الآية (كانت ملزوقة في ملف المصدر) زي مصحف المدينة. التوبة مالهاش بسملة.",
+ "generated": "2026-12-25",
+ "surah_index": [
+  {
+   "surah": 1,
+   "surah_ar": "الفاتحة",
+   "ayah_count": 7,
+   "file": "s001.json",
+   "bytes": 773
+  },
+  {
+   "surah": 2,
+   "surah_ar": "البقرة",
+   "ayah_count": 286,
+   "file": "s002.json",
+   "bytes": 113244
+  },
+  {
+   "surah": 3,
+   "surah_ar": "آل عمران",
+   "ayah_count": 200,
+   "file": "s003.json",
+   "bytes": 65162
+  },
+  {
+   "surah": 4,
+   "surah_ar": "النساء",
+   "ayah_count": 176,
+   "file": "s004.json",
+   "bytes": 69630
+  },
+  {
+   "surah": 5,
+   "surah_ar": "المائدة",
+   "ayah_count": 120,
+   "file": "s005.json",
+   "bytes": 52052
+  },
+  {
+   "surah": 6,
+   "surah_ar": "الأنعام",
+   "ayah_count": 165,
+   "file": "s006.json",
+   "bytes": 56167
+  },
+  {
+   "surah": 7,
+   "surah_ar": "الأعراف",
+   "ayah_count": 206,
+   "file": "s007.json",
+   "bytes": 63337
+  },
+  {
+   "surah": 8,
+   "surah_ar": "الأنفال",
+   "ayah_count": 75,
+   "file": "s008.json",
+   "bytes": 23610
+  },
+  {
+   "surah": 9,
+   "surah_ar": "التوبة",
+   "ayah_count": 129,
+   "file": "s009.json",
+   "bytes": 47661
+  },
+  {
+   "surah": 10,
+   "surah_ar": "يونس",
+   "ayah_count": 109,
+   "file": "s010.json",
+   "bytes": 33524
+  },
+  {
+   "surah": 11,
+   "surah_ar": "هود",
+   "ayah_count": 123,
+   "file": "s011.json",
+   "bytes": 34927
+  },
+  {
+   "surah": 12,
+   "surah_ar": "يوسف",
+   "ayah_count": 111,
+   "file": "s012.json",
+   "bytes": 32474
+  },
+  {
+   "surah": 13,
+   "surah_ar": "الرعد",
+   "ayah_count": 43,
+   "file": "s013.json",
+   "bytes": 15598
+  },
+  {
+   "surah": 14,
+   "surah_ar": "ابراهيم",
+   "ayah_count": 52,
+   "file": "s014.json",
+   "bytes": 15626
+  },
+  {
+   "surah": 15,
+   "surah_ar": "الحجر",
+   "ayah_count": 99,
+   "file": "s015.json",
+   "bytes": 13889
+  },
+  {
+   "surah": 16,
+   "surah_ar": "النحل",
+   "ayah_count": 128,
+   "file": "s016.json",
+   "bytes": 34839
+  },
+  {
+   "surah": 17,
+   "surah_ar": "الإسراء",
+   "ayah_count": 111,
+   "file": "s017.json",
+   "bytes": 29537
+  },
+  {
+   "surah": 18,
+   "surah_ar": "الكهف",
+   "ayah_count": 110,
+   "file": "s018.json",
+   "bytes": 29181
+  },
+  {
+   "surah": 19,
+   "surah_ar": "مريم",
+   "ayah_count": 98,
+   "file": "s019.json",
+   "bytes": 18373
+  },
+  {
+   "surah": 20,
+   "surah_ar": "طه",
+   "ayah_count": 135,
+   "file": "s020.json",
+   "bytes": 25361
+  },
+  {
+   "surah": 21,
+   "surah_ar": "الأنبياء",
+   "ayah_count": 112,
+   "file": "s021.json",
+   "bytes": 23095
+  },
+  {
+   "surah": 22,
+   "surah_ar": "الحج",
+   "ayah_count": 78,
+   "file": "s022.json",
+   "bytes": 23371
+  },
+  {
+   "surah": 23,
+   "surah_ar": "المؤمنون",
+   "ayah_count": 118,
+   "file": "s023.json",
+   "bytes": 20840
+  },
+  {
+   "surah": 24,
+   "surah_ar": "النور",
+   "ayah_count": 64,
+   "file": "s024.json",
+   "bytes": 24886
+  },
+  {
+   "surah": 25,
+   "surah_ar": "الفرقان",
+   "ayah_count": 77,
+   "file": "s025.json",
+   "bytes": 17269
+  },
+  {
+   "surah": 26,
+   "surah_ar": "الشعراء",
+   "ayah_count": 227,
+   "file": "s026.json",
+   "bytes": 27969
+  },
+  {
+   "surah": 27,
+   "surah_ar": "النمل",
+   "ayah_count": 93,
+   "file": "s027.json",
+   "bytes": 21690
+  },
+  {
+   "surah": 28,
+   "surah_ar": "القصص",
+   "ayah_count": 88,
+   "file": "s028.json",
+   "bytes": 26215
+  },
+  {
+   "surah": 29,
+   "surah_ar": "العنكبوت",
+   "ayah_count": 69,
+   "file": "s029.json",
+   "bytes": 19028
+  },
+  {
+   "surah": 30,
+   "surah_ar": "الروم",
+   "ayah_count": 60,
+   "file": "s030.json",
+   "bytes": 15579
+  },
+  {
+   "surah": 31,
+   "surah_ar": "لقمان",
+   "ayah_count": 34,
+   "file": "s031.json",
+   "bytes": 9668
+  },
+  {
+   "surah": 32,
+   "surah_ar": "السجدة",
+   "ayah_count": 30,
+   "file": "s032.json",
+   "bytes": 7050
+  },
+  {
+   "surah": 33,
+   "surah_ar": "الأحزاب",
+   "ayah_count": 73,
+   "file": "s033.json",
+   "bytes": 24778
+  },
+  {
+   "surah": 34,
+   "surah_ar": "سبإ",
+   "ayah_count": 54,
+   "file": "s034.json",
+   "bytes": 15887
+  },
+  {
+   "surah": 35,
+   "surah_ar": "فاطر",
+   "ayah_count": 45,
+   "file": "s035.json",
+   "bytes": 14193
+  },
+  {
+   "surah": 36,
+   "surah_ar": "يس",
+   "ayah_count": 83,
+   "file": "s036.json",
+   "bytes": 14267
+  },
+  {
+   "surah": 37,
+   "surah_ar": "الصافات",
+   "ayah_count": 182,
+   "file": "s037.json",
+   "bytes": 19847
+  },
+  {
+   "surah": 38,
+   "surah_ar": "ص",
+   "ayah_count": 88,
+   "file": "s038.json",
+   "bytes": 14557
+  },
+  {
+   "surah": 39,
+   "surah_ar": "الزمر",
+   "ayah_count": 75,
+   "file": "s039.json",
+   "bytes": 21623
+  },
+  {
+   "surah": 40,
+   "surah_ar": "غافر",
+   "ayah_count": 85,
+   "file": "s040.json",
+   "bytes": 22642
+  },
+  {
+   "surah": 41,
+   "surah_ar": "فصلت",
+   "ayah_count": 54,
+   "file": "s041.json",
+   "bytes": 14970
+  },
+  {
+   "surah": 42,
+   "surah_ar": "الشورى",
+   "ayah_count": 53,
+   "file": "s042.json",
+   "bytes": 15575
+  },
+  {
+   "surah": 43,
+   "surah_ar": "الزخرف",
+   "ayah_count": 89,
+   "file": "s043.json",
+   "bytes": 16764
+  },
+  {
+   "surah": 44,
+   "surah_ar": "الدخان",
+   "ayah_count": 59,
+   "file": "s044.json",
+   "bytes": 7351
+  },
+  {
+   "surah": 45,
+   "surah_ar": "الجاثية",
+   "ayah_count": 37,
+   "file": "s045.json",
+   "bytes": 9349
+  },
+  {
+   "surah": 46,
+   "surah_ar": "الأحقاف",
+   "ayah_count": 35,
+   "file": "s046.json",
+   "bytes": 11679
+  },
+  {
+   "surah": 47,
+   "surah_ar": "محمد",
+   "ayah_count": 38,
+   "file": "s047.json",
+   "bytes": 10794
+  },
+  {
+   "surah": 48,
+   "surah_ar": "الفتح",
+   "ayah_count": 29,
+   "file": "s048.json",
+   "bytes": 10759
+  },
+  {
+   "surah": 49,
+   "surah_ar": "الحجرات",
+   "ayah_count": 18,
+   "file": "s049.json",
+   "bytes": 6676
+  },
+  {
+   "surah": 50,
+   "surah_ar": "ق",
+   "ayah_count": 45,
+   "file": "s050.json",
+   "bytes": 7202
+  },
+  {
+   "surah": 51,
+   "surah_ar": "الذاريات",
+   "ayah_count": 60,
+   "file": "s051.json",
+   "bytes": 7623
+  },
+  {
+   "surah": 52,
+   "surah_ar": "الطور",
+   "ayah_count": 49,
+   "file": "s052.json",
+   "bytes": 6529
+  },
+  {
+   "surah": 53,
+   "surah_ar": "النجم",
+   "ayah_count": 62,
+   "file": "s053.json",
+   "bytes": 7384
+  },
+  {
+   "surah": 54,
+   "surah_ar": "القمر",
+   "ayah_count": 55,
+   "file": "s054.json",
+   "bytes": 7357
+  },
+  {
+   "surah": 55,
+   "surah_ar": "الرحمن",
+   "ayah_count": 78,
+   "file": "s055.json",
+   "bytes": 8607
+  },
+  {
+   "surah": 56,
+   "surah_ar": "الواقعة",
+   "ayah_count": 96,
+   "file": "s056.json",
+   "bytes": 9220
+  },
+  {
+   "surah": 57,
+   "surah_ar": "الحديد",
+   "ayah_count": 29,
+   "file": "s057.json",
+   "bytes": 10932
+  },
+  {
+   "surah": 58,
+   "surah_ar": "المجادلة",
+   "ayah_count": 22,
+   "file": "s058.json",
+   "bytes": 8861
+  },
+  {
+   "surah": 59,
+   "surah_ar": "الحشر",
+   "ayah_count": 24,
+   "file": "s059.json",
+   "bytes": 8484
+  },
+  {
+   "surah": 60,
+   "surah_ar": "الممتحنة",
+   "ayah_count": 13,
+   "file": "s060.json",
+   "bytes": 6682
+  },
+  {
+   "surah": 61,
+   "surah_ar": "الصف",
+   "ayah_count": 14,
+   "file": "s061.json",
+   "bytes": 4230
+  },
+  {
+   "surah": 62,
+   "surah_ar": "الجمعة",
+   "ayah_count": 11,
+   "file": "s062.json",
+   "bytes": 3370
+  },
+  {
+   "surah": 63,
+   "surah_ar": "المنافقون",
+   "ayah_count": 11,
+   "file": "s063.json",
+   "bytes": 3573
+  },
+  {
+   "surah": 64,
+   "surah_ar": "التغابن",
+   "ayah_count": 18,
+   "file": "s064.json",
+   "bytes": 4866
+  },
+  {
+   "surah": 65,
+   "surah_ar": "الطلاق",
+   "ayah_count": 12,
+   "file": "s065.json",
+   "bytes": 5330
+  },
+  {
+   "surah": 66,
+   "surah_ar": "التحريم",
+   "ayah_count": 12,
+   "file": "s066.json",
+   "bytes": 4782
+  },
+  {
+   "surah": 67,
+   "surah_ar": "الملك",
+   "ayah_count": 30,
+   "file": "s067.json",
+   "bytes": 6187
+  },
+  {
+   "surah": 68,
+   "surah_ar": "القلم",
+   "ayah_count": 52,
+   "file": "s068.json",
+   "bytes": 6448
+  },
+  {
+   "surah": 69,
+   "surah_ar": "الحاقة",
+   "ayah_count": 52,
+   "file": "s069.json",
+   "bytes": 5781
+  },
+  {
+   "surah": 70,
+   "surah_ar": "المعارج",
+   "ayah_count": 44,
+   "file": "s070.json",
+   "bytes": 4964
+  },
+  {
+   "surah": 71,
+   "surah_ar": "نوح",
+   "ayah_count": 28,
+   "file": "s071.json",
+   "bytes": 4538
+  },
+  {
+   "surah": 72,
+   "surah_ar": "الجن",
+   "ayah_count": 28,
+   "file": "s072.json",
+   "bytes": 5231
+  },
+  {
+   "surah": 73,
+   "surah_ar": "المزمل",
+   "ayah_count": 20,
+   "file": "s073.json",
+   "bytes": 3947
+  },
+  {
+   "surah": 74,
+   "surah_ar": "المدثر",
+   "ayah_count": 56,
+   "file": "s074.json",
+   "bytes": 5581
+  },
+  {
+   "surah": 75,
+   "surah_ar": "القيامة",
+   "ayah_count": 40,
+   "file": "s075.json",
+   "bytes": 3792
+  },
+  {
+   "surah": 76,
+   "surah_ar": "الانسان",
+   "ayah_count": 31,
+   "file": "s076.json",
+   "bytes": 5057
+  },
+  {
+   "surah": 77,
+   "surah_ar": "المرسلات",
+   "ayah_count": 50,
+   "file": "s077.json",
+   "bytes": 4579
+  },
+  {
+   "surah": 78,
+   "surah_ar": "النبإ",
+   "ayah_count": 40,
+   "file": "s078.json",
+   "bytes": 4063
+  },
+  {
+   "surah": 79,
+   "surah_ar": "النازعات",
+   "ayah_count": 46,
+   "file": "s079.json",
+   "bytes": 4273
+  },
+  {
+   "surah": 80,
+   "surah_ar": "عبس",
+   "ayah_count": 42,
+   "file": "s080.json",
+   "bytes": 3342
+  },
+  {
+   "surah": 81,
+   "surah_ar": "التكوير",
+   "ayah_count": 29,
+   "file": "s081.json",
+   "bytes": 2452
+  },
+  {
+   "surah": 82,
+   "surah_ar": "الإنفطار",
+   "ayah_count": 19,
+   "file": "s082.json",
+   "bytes": 1831
+  },
+  {
+   "surah": 83,
+   "surah_ar": "المطففين",
+   "ayah_count": 36,
+   "file": "s083.json",
+   "bytes": 3895
+  },
+  {
+   "surah": 84,
+   "surah_ar": "الإنشقاق",
+   "ayah_count": 25,
+   "file": "s084.json",
+   "bytes": 2440
+  },
+  {
+   "surah": 85,
+   "surah_ar": "البروج",
+   "ayah_count": 22,
+   "file": "s085.json",
+   "bytes": 2406
+  },
+  {
+   "surah": 86,
+   "surah_ar": "الطارق",
+   "ayah_count": 17,
+   "file": "s086.json",
+   "bytes": 1463
+  },
+  {
+   "surah": 87,
+   "surah_ar": "الأعلى",
+   "ayah_count": 19,
+   "file": "s087.json",
+   "bytes": 1713
+  },
+  {
+   "surah": 88,
+   "surah_ar": "الغاشية",
+   "ayah_count": 26,
+   "file": "s088.json",
+   "bytes": 2189
+  },
+  {
+   "surah": 89,
+   "surah_ar": "الفجر",
+   "ayah_count": 30,
+   "file": "s089.json",
+   "bytes": 3108
+  },
+  {
+   "surah": 90,
+   "surah_ar": "البلد",
+   "ayah_count": 20,
+   "file": "s090.json",
+   "bytes": 1897
+  },
+  {
+   "surah": 91,
+   "surah_ar": "الشمس",
+   "ayah_count": 15,
+   "file": "s091.json",
+   "bytes": 1382
+  },
+  {
+   "surah": 92,
+   "surah_ar": "الليل",
+   "ayah_count": 21,
+   "file": "s092.json",
+   "bytes": 1841
+  },
+  {
+   "surah": 93,
+   "surah_ar": "الضحى",
+   "ayah_count": 11,
+   "file": "s093.json",
+   "bytes": 994
+  },
+  {
+   "surah": 94,
+   "surah_ar": "الشرح",
+   "ayah_count": 8,
+   "file": "s094.json",
+   "bytes": 652
+  },
+  {
+   "surah": 95,
+   "surah_ar": "التين",
+   "ayah_count": 8,
+   "file": "s095.json",
+   "bytes": 861
+  },
+  {
+   "surah": 96,
+   "surah_ar": "العلق",
+   "ayah_count": 19,
+   "file": "s096.json",
+   "bytes": 1673
+  },
+  {
+   "surah": 97,
+   "surah_ar": "القدر",
+   "ayah_count": 5,
+   "file": "s097.json",
+   "bytes": 643
+  },
+  {
+   "surah": 98,
+   "surah_ar": "البينة",
+   "ayah_count": 8,
+   "file": "s098.json",
+   "bytes": 1887
+  },
+  {
+   "surah": 99,
+   "surah_ar": "الزلزلة",
+   "ayah_count": 8,
+   "file": "s099.json",
+   "bytes": 873
+  },
+  {
+   "surah": 100,
+   "surah_ar": "العاديات",
+   "ayah_count": 11,
+   "file": "s100.json",
+   "bytes": 995
+  },
+  {
+   "surah": 101,
+   "surah_ar": "القارعة",
+   "ayah_count": 11,
+   "file": "s101.json",
+   "bytes": 933
+  },
+  {
+   "surah": 102,
+   "surah_ar": "التكاثر",
+   "ayah_count": 8,
+   "file": "s102.json",
+   "bytes": 746
+  },
+  {
+   "surah": 103,
+   "surah_ar": "العصر",
+   "ayah_count": 3,
+   "file": "s103.json",
+   "bytes": 410
+  },
+  {
+   "surah": 104,
+   "surah_ar": "الهمزة",
+   "ayah_count": 9,
+   "file": "s104.json",
+   "bytes": 832
+  },
+  {
+   "surah": 105,
+   "surah_ar": "الفيل",
+   "ayah_count": 5,
+   "file": "s105.json",
+   "bytes": 565
+  },
+  {
+   "surah": 106,
+   "surah_ar": "قريش",
+   "ayah_count": 4,
+   "file": "s106.json",
+   "bytes": 459
+  },
+  {
+   "surah": 107,
+   "surah_ar": "الماعون",
+   "ayah_count": 7,
+   "file": "s107.json",
+   "bytes": 669
+  },
+  {
+   "surah": 108,
+   "surah_ar": "الكوثر",
+   "ayah_count": 3,
+   "file": "s108.json",
+   "bytes": 310
+  },
+  {
+   "surah": 109,
+   "surah_ar": "الكافرون",
+   "ayah_count": 6,
+   "file": "s109.json",
+   "bytes": 594
+  },
+  {
+   "surah": 110,
+   "surah_ar": "النصر",
+   "ayah_count": 3,
+   "file": "s110.json",
+   "bytes": 452
+  },
+  {
+   "surah": 111,
+   "surah_ar": "المسد",
+   "ayah_count": 5,
+   "file": "s111.json",
+   "bytes": 509
+  },
+  {
+   "surah": 112,
+   "surah_ar": "الإخلاص",
+   "ayah_count": 4,
+   "file": "s112.json",
+   "bytes": 351
+  },
+  {
+   "surah": 113,
+   "surah_ar": "الفلق",
+   "ayah_count": 5,
+   "file": "s113.json",
+   "bytes": 467
+  },
+  {
+   "surah": 114,
+   "surah_ar": "الناس",
+   "ayah_count": 6,
+   "file": "s114.json",
+   "bytes": 504
+  }
+ ]
+}
