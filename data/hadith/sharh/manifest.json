@@ -1,0 +1,114 @@
+[
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-01.json",
+  "entries": 700,
+  "mb": 5.99
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-02.json",
+  "entries": 700,
+  "mb": 5.42
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-03.json",
+  "entries": 700,
+  "mb": 5.31
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-04.json",
+  "entries": 700,
+  "mb": 4.39
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-05.json",
+  "entries": 700,
+  "mb": 4.42
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-06.json",
+  "entries": 700,
+  "mb": 4.8
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-07.json",
+  "entries": 700,
+  "mb": 7.42
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-08.json",
+  "entries": 700,
+  "mb": 5.46
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-09.json",
+  "entries": 700,
+  "mb": 6.81
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-10.json",
+  "entries": 700,
+  "mb": 7.09
+ },
+ {
+  "book": "bukhari",
+  "sharh": "فتح الباري شرح صحيح البخاري",
+  "file": "sharh-bukhari-11.json",
+  "entries": 8,
+  "mb": 0.21
+ },
+ {
+  "book": "muslim",
+  "sharh": "المنهاج شرح صحيح مسلم",
+  "file": "sharh-muslim-01.json",
+  "entries": 441,
+  "mb": 3.74
+ },
+ {
+  "book": "abu-dawud",
+  "sharh": "عون المعبود شرح سنن أبي داود",
+  "file": "sharh-abu-dawud-01.json",
+  "entries": 270,
+  "mb": 2.18
+ },
+ {
+  "book": "tirmidhi",
+  "sharh": "تحفة الأحوذي شرح جامع الترمذي",
+  "file": "sharh-tirmidhi-01.json",
+  "entries": 528,
+  "mb": 4.99
+ },
+ {
+  "book": "malik",
+  "sharh": "شرح الزرقاني على الموطأ",
+  "file": "sharh-malik-01.json",
+  "entries": 600,
+  "mb": 5.25
+ },
+ {
+  "book": "malik",
+  "sharh": "شرح الزرقاني على الموطأ",
+  "file": "sharh-malik-02.json",
+  "entries": 473,
+  "mb": 4.41
+ }
+]
