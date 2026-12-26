@@ -1,8 +1,8 @@
 {
  "book": "bukhari",
  "voice": "Achird",
- "generated_at": "2026-12-26T10:28:08+02:00",
- "count": 600,
+ "generated_at": "2026-12-26T13:20:33+02:00",
+ "count": 650,
  "items": [
   {
    "number": 1,
@@ -3003,6 +3003,256 @@
    "number": 765,
    "file": "765.mp3",
    "dur": 21
+  },
+  {
+   "number": 766,
+   "file": "766.mp3",
+   "dur": 35
+  },
+  {
+   "number": 767,
+   "file": "767.mp3",
+   "dur": 18
+  },
+  {
+   "number": 768,
+   "file": "768.mp3",
+   "dur": 31
+  },
+  {
+   "number": 769,
+   "file": "769.mp3",
+   "dur": 22
+  },
+  {
+   "number": 770,
+   "file": "770.mp3",
+   "dur": 35
+  },
+  {
+   "number": 771,
+   "file": "771.mp3",
+   "dur": 60
+  },
+  {
+   "number": 772,
+   "file": "772.mp3",
+   "dur": 33
+  },
+  {
+   "number": 773,
+   "file": "773.mp3",
+   "dur": 133
+  },
+  {
+   "number": 774,
+   "file": "774.mp3",
+   "dur": 25
+  },
+  {
+   "number": 775,
+   "file": "775.mp3",
+   "dur": 32
+  },
+  {
+   "number": 776,
+   "file": "776.mp3",
+   "dur": 40
+  },
+  {
+   "number": 777,
+   "file": "777.mp3",
+   "dur": 23
+  },
+  {
+   "number": 778,
+   "file": "778.mp3",
+   "dur": 32
+  },
+  {
+   "number": 779,
+   "file": "779.mp3",
+   "dur": 25
+  },
+  {
+   "number": 780,
+   "file": "780.mp3",
+   "dur": 24
+  },
+  {
+   "number": 781,
+   "file": "781.mp3",
+   "dur": 25
+  },
+  {
+   "number": 782,
+   "file": "782.mp3",
+   "dur": 28
+  },
+  {
+   "number": 783,
+   "file": "783.mp3",
+   "dur": 27
+  },
+  {
+   "number": 784,
+   "file": "784.mp3",
+   "dur": 32
+  },
+  {
+   "number": 785,
+   "file": "785.mp3",
+   "dur": 26
+  },
+  {
+   "number": 786,
+   "file": "786.mp3",
+   "dur": 49
+  },
+  {
+   "number": 787,
+   "file": "787.mp3",
+   "dur": 28
+  },
+  {
+   "number": 788,
+   "file": "788.mp3",
+   "dur": 29
+  },
+  {
+   "number": 789,
+   "file": "789.mp3",
+   "dur": 63
+  },
+  {
+   "number": 790,
+   "file": "790.mp3",
+   "dur": 27
+  },
+  {
+   "number": 791,
+   "file": "791.mp3",
+   "dur": 26
+  },
+  {
+   "number": 792,
+   "file": "792.mp3",
+   "dur": 28
+  },
+  {
+   "number": 793,
+   "file": "793.mp3",
+   "dur": 86
+  },
+  {
+   "number": 794,
+   "file": "794.mp3",
+   "dur": 22
+  },
+  {
+   "number": 795,
+   "file": "795.mp3",
+   "dur": 38
+  },
+  {
+   "number": 796,
+   "file": "796.mp3",
+   "dur": 30
+  },
+  {
+   "number": 797,
+   "file": "797.mp3",
+   "dur": 38
+  },
+  {
+   "number": 798,
+   "file": "798.mp3",
+   "dur": 9
+  },
+  {
+   "number": 799,
+   "file": "799.mp3",
+   "dur": 49
+  },
+  {
+   "number": 800,
+   "file": "800.mp3",
+   "dur": 23
+  },
+  {
+   "number": 801,
+   "file": "801.mp3",
+   "dur": 21
+  },
+  {
+   "number": 802,
+   "file": "802.mp3",
+   "dur": 53
+  },
+  {
+   "number": 803,
+   "file": "803.mp3",
+   "dur": 92
+  },
+  {
+   "number": 804,
+   "file": "804.mp3",
+   "dur": 58
+  },
+  {
+   "number": 805,
+   "file": "805.mp3",
+   "dur": 60
+  },
+  {
+   "number": 806,
+   "file": "806.mp3",
+   "dur": 432
+  },
+  {
+   "number": 807,
+   "file": "807.mp3",
+   "dur": 18
+  },
+  {
+   "number": 808,
+   "file": "808.mp3",
+   "dur": 31
+  },
+  {
+   "number": 809,
+   "file": "809.mp3",
+   "dur": 24
+  },
+  {
+   "number": 810,
+   "file": "810.mp3",
+   "dur": 18
+  },
+  {
+   "number": 811,
+   "file": "811.mp3",
+   "dur": 32
+  },
+  {
+   "number": 812,
+   "file": "812.mp3",
+   "dur": 32
+  },
+  {
+   "number": 813,
+   "file": "813.mp3",
+   "dur": 121
+  },
+  {
+   "number": 814,
+   "file": "814.mp3",
+   "dur": 28
+  },
+  {
+   "number": 815,
+   "file": "815.mp3",
+   "dur": 19
   }
  ]
 }
